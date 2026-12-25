@@ -74,7 +74,7 @@ If all **800 students** open CloudWise at the exact same moment:
 ### Local Setup
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
+git clone https://github.com/vaishnavichoudhary001/CloudWise.git
 cd CloudWise
 npm install
 cp .env.example .env.local
@@ -141,7 +141,7 @@ Deletes a saved scenario by ID.
 
 - **Live Demo:** `<YOUR_VERCEL_FRONTEND_URL>`
 - **Health Endpoint:** `<YOUR_VERCEL_FRONTEND_URL>/health`
-- **GitHub Repository:** `<YOUR_PUBLIC_GITHUB_REPO_URL>`
+- **GitHub Repository:** https://github.com/vaishnavichoudhary001/CloudWise
 - **Demo Video (2–3 min):** `<YOUR_UNLISTED_YOUTUBE_OR_DRIVE_LINK>`
 
 ---
