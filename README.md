@@ -3,9 +3,9 @@
 ## 1. Project Overview
 
 - **Project name:** CloudWise
-- **Student name:** `<YOUR FULL NAME>`
-- **University roll number:** `<YOUR ROLL NUMBER>`
-- **Section:** `<YOUR SECTION>`
+- **Student name:** Vaishnavi Choudhary
+- **University roll number:** 2500320101277
+- **Section:** 35
 - **Problem chosen:** Problem 2 — CloudWise (Service-Model and Cost Advisor)
 - **Summary:** Recommends cloud models, compares ABES Cloud costs, and simulates 24-hour elastic auto-scaling.
 
@@ -98,7 +98,7 @@ Open `http://localhost:3000`.
 #### `GET /health`
 Returns deployment health metadata matching the hackathon spec:
 ```json
-{ "roll_no": "2300320100000", "problem": 2, "commit": "a1b2c3d" }
+{ "roll_no": "2500320101277", "problem": 2, "commit": "a1b2c3d" }
 ```
 
 #### `POST /api/estimate`
@@ -150,4 +150,4 @@ Deletes a saved scenario by ID.
 
 I declare that this project is my own individual work completed within the 48-hour hackathon window, that I understand every file and formula in this repository, and that I can explain and modify it live during the viva.
 
-- **AI tools used:** `<List any AI tools used and what for, e.g., code scaffolding, debugging, documentation>`
+- **AI tools used:** Antigravity (Google DeepMind) for project scaffolding, code generation, debugging, documentation, and architecture diagram creation. All code, formulas, and system parameters have been reviewed by me.
