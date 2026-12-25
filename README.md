@@ -139,8 +139,8 @@ Deletes a saved scenario by ID.
 
 ## 7. Important Links
 
-- **Live Demo:** `<YOUR_VERCEL_FRONTEND_URL>`
-- **Health Endpoint:** `<YOUR_VERCEL_FRONTEND_URL>/health`
+- **Live Demo:** https://cloud-wise-eight.vercel.app/
+- **Health Endpoint:** https://cloud-wise-eight.vercel.app/health
 - **GitHub Repository:** https://github.com/vaishnavichoudhary001/CloudWise
 - **Demo Video (2–3 min):** `<YOUR_UNLISTED_YOUTUBE_OR_DRIVE_LINK>`
 
