@@ -66,10 +66,6 @@ export default function HomePage() {
 
         <div className="relative flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
           <div className="space-y-3 max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200/80 text-blue-700 text-xs font-bold tracking-wide">
-              <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
-              ABES Cloud Hackathon 2026 · Problem 2
-            </div>
             <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight text-slate-900 leading-tight">
               Cloud Service-Model &amp;{' '}
               <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
