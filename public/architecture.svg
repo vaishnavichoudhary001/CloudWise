@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="vercelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" rx="16" fill="url(#bg)"/>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">CloudWise — Technical Architecture (Zero-Cost Stack)</text>
+  <text x="480" y="60" text-anchor="middle" font-size="13" fill="#475569">Problem 2 · Fundamental Cloud Computing (25VA302) · Stateless Serverless Next.js + Managed PostgreSQL</text>
+
+  <!-- Client Box -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="160" width="170" height="170" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="40" y="160" width="170" height="36" rx="14" fill="#2563eb"/>
+    <rect x="40" y="182" width="170" height="14" fill="#2563eb"/>
+    <text x="125" y="183" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">USERS &amp; EVALUATORS</text>
+    <text x="125" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Web Browser / CLI</text>
+    <text x="125" y="246" text-anchor="middle" font-size="11" fill="#475569">• Workload Form UI</text>
+    <text x="125" y="264" text-anchor="middle" font-size="11" fill="#475569">• Interactive Charts</text>
+    <text x="125" y="282" text-anchor="middle" font-size="11" fill="#475569">• PDF Report Export</text>
+    <text x="125" y="300" text-anchor="middle" font-size="11" fill="#475569">• REST API / curl</text>
+  </g>
+
+  <!-- Arrow Client -> Vercel -->
+  <line x1="210" y1="245" x2="275" y2="245" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="242" y="236" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">HTTPS</text>
+
+  <!-- Vercel Container -->
+  <g filter="url(#shadow)">
+    <rect x="280" y="95" width="380" height="325" rx="16" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+    <rect x="280" y="95" width="380" height="42" rx="16" fill="url(#vercelGrad)"/>
+    <rect x="280" y="120" width="380" height="17" fill="#1e293b"/>
+    <text x="470" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">VERCEL HOBBY (PaaS · Free Tier · Zero Card)</text>
+
+    <!-- Frontend Box -->
+    <rect x="302" y="155" width="336" height="90" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="318" y="176" font-size="12" font-weight="700" fill="#1e40af">FRONTEND — Next.js App Router (React + Tailwind + Recharts)</text>
+    <text x="318" y="196" font-size="11" fill="#1e293b">• / Advisor (Form + Cost + Elasticity + Break-Even)</text>
+    <text x="318" y="213" font-size="11" fill="#1e293b">• /scenarios &amp; /scenario/[id] (Shareable URLs)</text>
+    <text x="318" y="230" font-size="11" fill="#1e293b">• /compare (Side-by-Side)   • /how-we-decide (Rules)</text>
+
+    <!-- Backend Serverless Functions -->
+    <rect x="302" y="260" width="336" height="95" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+    <text x="318" y="281" font-size="12" font-weight="700" fill="#166534">BACKEND — Vercel Serverless Functions (Stateless API)</text>
+    <text x="318" y="301" font-size="11" fill="#1e293b">• GET  /health (roll_no, problem: 2, commit)</text>
+    <text x="318" y="318" font-size="11" fill="#1e293b">• POST /api/estimate (Zod validated JSON breakdown)</text>
+    <text x="318" y="335" font-size="11" fill="#1e293b">• GET/POST /api/scenarios   • GET/DELETE /api/scenarios/[id]</text>
+
+    <!-- Config Box -->
+    <rect x="302" y="366" width="336" height="38" rx="8" fill="#fefce8" stroke="#fde047" stroke-width="1.2"/>
+    <text x="470" y="389" text-anchor="middle" font-size="11" font-weight="600" fill="#854d0e">Single Config: src/config/cloudwise.ts (70% util · min 1 · 1h delay · Rate Card)</text>
+  </g>
+
+  <!-- Arrow Vercel -> DB -->
+  <line x1="660" y1="305" x2="725" y2="305" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="692" y="295" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">TLS SQL</text>
+
+  <!-- Database Box -->
+  <g filter="url(#shadow)">
+    <rect x="730" y="220" width="190" height="170" rx="14" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+    <rect x="730" y="220" width="190" height="36" rx="14" fill="#0d9488"/>
+    <rect x="730" y="242" width="190" height="14" fill="#0d9488"/>
+    <text x="825" y="243" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">DATABASE (PaaS / DBaaS)</text>
+    <text x="825" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Neon / Supabase</text>
+    <text x="825" y="298" text-anchor="middle" font-size="12" font-weight="600" fill="#0f766e">PostgreSQL Free Tier</text>
+    <text x="825" y="324" text-anchor="middle" font-size="11" fill="#475569">Table: scenarios</text>
+    <text x="825" y="341" text-anchor="middle" font-size="10" fill="#64748b">id · name · description</text>
+    <text x="825" y="356" text-anchor="middle" font-size="10" fill="#64748b">workload (JSONB) · estimate (JSONB)</text>
+    <text x="825" y="374" text-anchor="middle" font-size="10" font-weight="600" fill="#0f766e">Scales to zero · No card</text>
+  </g>
+
+  <!-- GitHub Box -->
+  <g filter="url(#shadow)">
+    <rect x="730" y="95" width="190" height="100" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <text x="825" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">CODE &amp; CI/CD (SaaS)</text>
+    <text x="825" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">GitHub Public Repo</text>
+    <text x="825" y="164" text-anchor="middle" font-size="10" fill="#475569">Auto-deploy on push</text>
+    <text x="825" y="180" text-anchor="middle" font-size="10" fill="#475569">VERCEL_GIT_COMMIT_SHA → /health</text>
+  </g>
+
+  <!-- Arrow GitHub -> Vercel -->
+  <line x1="730" y1="145" x2="665" y2="145" stroke="#475569" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+
+  <!-- Footer bar -->
+  <rect x="40" y="445" width="880" height="48" rx="10" fill="#e2e8f0" opacity="0.6"/>
+  <text x="480" y="467" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">Key Cloud Properties Demonstrated: On-Demand Self-Service · Elasticity · Measured Service · Statelessness · Zero Secrets in Code</text>
+  <text x="480" y="484" text-anchor="middle" font-size="11" fill="#475569">Environment variables (DATABASE_URL, ROLL_NO) stored strictly in platform dashboard; .env.example lists names only.</text>
+</svg>
